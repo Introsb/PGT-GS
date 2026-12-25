@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.DS_Store
+.vscode/
+.idea/
+output/
+outputs/
+checkpoints/
+data/
+datasets/
+*.pth
+*.ply
+*.log
+*.tmp
+submodules/
